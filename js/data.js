@@ -1,6 +1,6 @@
 /**
  * Hüseyin Tunca — Merkezi Site İçerik Dosyası (TR / EN)
- * Tam ekran kolaj (8 fotoğraf + 1 kitap), ödüllü fotoğraflar, 14 karelik galeri, kitaplar, tezler, makaleler.
+ * Tam ekran kolaj (8 fotoğraf), ödüllü fotoğraflar, 14 karelik galeri, kitaplar, tezler, makaleler.
  */
 
 window.SITE_DATA = {
@@ -69,7 +69,7 @@ window.SITE_DATA = {
     ]
   },
 
-  // Ana sayfa kolajı: 9 katman = 8 fotoğraf + YALNIZCA 1 tıklanabilir kitap
+  // Ana sayfa kolajı: 8 fotoğraf (kitapsız, portresiz, tam ekran katmanlı)
   // Merkezde: B9mRLOmAHWs (ig-center-b9mr.jpg)
   collageItems: [
     // Üst bant
@@ -79,7 +79,7 @@ window.SITE_DATA = {
       image: "assets/images/ig-csy7.jpg",
       left: "-2%",
       top: "-4%",
-      width: "62%",
+      width: "65%",
       z: 1,
       tone: "dim"
     },
@@ -87,9 +87,9 @@ window.SITE_DATA = {
       type: "photo",
       galleryIndex: 1, // ig-award-sesi-denizin (Sesi Denizin — ödüllü/sergileme)
       image: "assets/images/ig-award-sesi-denizin.jpg",
-      left: "59%",
-      top: "-11%",
-      width: "43%",
+      left: "61%",
+      top: "-9%",
+      width: "41%",
       z: 2,
       tone: "dim"
     },
@@ -101,7 +101,7 @@ window.SITE_DATA = {
       image: "assets/images/ig-dtgm.jpg",
       left: "-2%",
       top: "27%",
-      width: "34%",
+      width: "38%",
       z: 3,
       tone: "dim"
     },
@@ -110,7 +110,7 @@ window.SITE_DATA = {
       galleryIndex: 0, // ig-award-gulen-yuzu (Gülen Yüzü — ödüllü/sergileme)
       image: "assets/images/ig-award-gulen-yuzu.jpg",
       left: "63%",
-      top: "27%",
+      top: "29%",
       width: "39%",
       z: 3,
       tone: "dim"
@@ -132,8 +132,8 @@ window.SITE_DATA = {
       galleryIndex: 7, // ig-b9tw (Antakya — Işık)
       image: "assets/images/ig-b9tw.jpg",
       left: "26%",
-      top: "61%",
-      width: "46%",
+      top: "60%",
+      width: "48%",
       z: 3,
       tone: "dim"
     },
@@ -148,31 +148,16 @@ window.SITE_DATA = {
       tone: "dim"
     },
 
-    // MERKEZ ODAK: B9mRLOmAHWs (Siyah Beyaz)
+    // MERKEZ ODAK: B9mRLOmAHWs (Siyah Beyaz — tam ortalı)
     {
       type: "photo",
       galleryIndex: 2, // ig-center-b9mr
       image: "assets/images/ig-center-b9mr.jpg",
-      left: "30.5%",
+      left: "34%",
       top: "16%",
       width: "32%",
       z: 6,
       tone: "focal"
-    },
-
-    // Ana sayfadaki TEK tıklanabilir kitap kapağı
-    {
-      type: "book",
-      bookId: "book-kahramanin-yolculugu",
-      title: "Türk Masallarında Kahramanın Yolculuğu",
-      seriesTr: "KİTAP · VADİ YAYINLARI",
-      seriesEn: "BOOK · VADİ YAYINLARI",
-      image: "assets/images/book-kahramanin-yolculugu.jpg",
-      left: "61%",
-      top: "31%",
-      width: "14.5%",
-      z: 8,
-      tone: "book"
     }
   ],
 
