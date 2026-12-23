@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hüseyin Tunca — Araştırmacı</title>
+    <meta
+      name="description"
+      content="Hüseyin Tunca'nın kişisel web sitesi. @hsyntnc fotoğraf seçkisi, kitaplar, YÖKTEZ tezleri, Academia.edu makaleleri ve senaryo çalışmaları."
+    />
+    <meta property="og:title" content="Hüseyin Tunca — Araştırmacı" />
+    <meta
+      property="og:description"
+      content="@hsyntnc fotoğraf seçkisi, kitaplar, tezler, makaleler ve senaryo çalışmaları."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#08090a" />
+
+    <!-- Minimal inline SVG monogram favicon -->
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2308090a'/%3E%3Ctext x='32' y='41' font-family='Georgia,serif' font-style='italic' font-size='26' fill='%23f5f5f2' text-anchor='middle'%3EHT%3C/text%3E%3C/svg%3E"
+    />
+
+    <!-- Default to atmospheric dark theme matching the collage reference -->
+    <script>
+      (function () {
+        try {
+          var savedTheme = localStorage.getItem("theme");
+          var theme = savedTheme === "light" ? "light" : "dark";
+          document.documentElement.setAttribute("data-theme", theme);
+          var savedLang = localStorage.getItem("lang");
+          if (savedLang === "en" || savedLang === "tr") {
+            document.documentElement.setAttribute("lang", savedLang);
+          }
+        } catch (e) {}
+      })();
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body class="is-home-view">
+    <a class="skip-link" href="#main" id="skipLink">İçeriğe geç</a>
+
+    <!-- Floating Editorial Header (transparent over collage on Home, translucent bar on inner views) -->
+    <header class="site-header" id="siteHeader">
+      <div class="header-inner">
+        <a href="#home" class="brand" data-view-link="home">
+          <span class="brand-signature">Hüseyin Tunca</span>
+          <span class="brand-subtitle" id="brandSubtitle">ARAŞTIRMACI</span>
+        </a>
+
+        <nav class="site-nav" id="primaryNav" aria-label="Ana menü">
+          <a href="#home" class="nav-tab is-active" data-view-link="home">ANA SAYFA</a>
+          <a href="#books" class="nav-tab" data-view-link="books">KİTAPLAR</a>
+          <a href="#academic" class="nav-tab" data-view-link="academic">AKADEMİK</a>
+          <a href="#photography" class="nav-tab" data-view-link="photography">FOTOĞRAF</a>
+          <a href="#screenwriting" class="nav-tab" data-view-link="screenwriting">SENARYO</a>
+          <a href="#info" class="nav-tab" data-view-link="info">BİLGİ</a>
+        </nav>
+
+        <div class="header-utils">
+          <button
+            type="button"
+            class="util-lang-btn"
+            id="langToggle"
+            aria-label="Dil seçimi"
+          >
+            EN
+          </button>
+
+          <button
+            type="button"
+            class="util-icon-btn"
+            id="themeToggle"
+            aria-label="Açık temaya geç"
+          >
+            <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="5" />
+              <line x1="12" y1="1" x2="12" y2="3" />
+              <line x1="12" y1="21" x2="12" y2="23" />
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+              <line x1="1" y1="12" x2="3" y2="12" />
+              <line x1="21" y1="12" x2="23" y2="12" />
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+            </svg>
+            <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+          </button>
+
+          <button
+            type="button"
+            class="util-icon-btn menu-toggle"
+            id="menuToggle"
+            aria-expanded="false"
+            aria-controls="mobileMenu"
+            aria-label="Menüyü aç"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true">
+              <line x1="3" y1="7" x2="21" y2="7" />
+              <line x1="3" y1="12" x2="21" y2="12" />
+              <line x1="3" y1="17" x2="21" y2="17" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Drawer -->
+      <div class="mobile-menu" id="mobileMenu" hidden>
+        <nav class="mobile-menu-inner" aria-label="Mobil menü">
+          <a href="#home" class="mobile-nav-tab is-active" data-view-link="home">ANA SAYFA</a>
+          <a href="#books" class="mobile-nav-tab" data-view-link="books">KİTAPLAR</a>
+          <a href="#academic" class="mobile-nav-tab" data-view-link="academic">AKADEMİK</a>
+          <a href="#photography" class="mobile-nav-tab" data-view-link="photography">FOTOĞRAF</a>
+          <a href="#screenwriting" class="mobile-nav-tab" data-view-link="screenwriting">SENARYO</a>
+          <a href="#info" class="mobile-nav-tab" data-view-link="info">BİLGİ</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- View 1: HOME — Full-Bleed Overlapping Collage (Zero Personal Portrait) -->
+      <section class="view is-active" id="view-home" data-view="home">
+        <div class="collage-stage">
+          <div class="collage-canvas" id="collageCanvas"></div>
+          <div class="collage-scrim-top" aria-hidden="true"></div>
+          <div class="collage-scrim-left" aria-hidden="true"></div>
+          <div class="collage-scrim-bottom" aria-hidden="true"></div>
+
+          <!-- Floating Left Rail ("Oku / Takip Et") -->
+          <aside class="collage-rail" id="collageRail" aria-label="Hızlı bağlantılar"></aside>
+
+          <!-- Subtle bottom hint -->
+          <div class="collage-footer-note" id="collageFooterNote">© 2026 HÜSEYİN TUNCA · @HSYNTNC</div>
+        </div>
+      </section>
+
+      <!-- View 2: BOOKS — Real Covers & Verified Metadata -->
+      <section class="view" id="view-books" data-view="books" hidden>
+        <div class="page-wrap page-narrow">
+          <div class="page-head">
+            <span class="mono-eyebrow" id="booksEyebrow"></span>
+            <h1 class="page-title" id="booksHeading">Kitaplar</h1>
+            <p class="page-lead" id="booksLead"></p>
+          </div>
+          <div id="booksFeatured"></div>
+          <div class="books-grid" id="booksGrid"></div>
+          <p class="page-note" id="booksNote"></p>
+        </div>
+      </section>
+
+      <!-- View 3: ACADEMIC — YÖKTEZ Theses & Academia.edu Articles -->
+      <section class="view" id="view-academic" data-view="academic" hidden>
+        <div class="page-wrap page-narrow">
+          <div class="page-head">
+            <span class="mono-eyebrow" id="academicEyebrow"></span>
+            <h1 class="page-title" id="academicHeading">Akademik Çalışmalar</h1>
+            <p class="page-lead" id="academicLead"></p>
+          </div>
+
+          <div class="index-section">
+            <h2 class="mono-section-label" id="thesesLabel"></h2>
+            <div class="theses-list" id="thesesList"></div>
+          </div>
+
+          <div class="index-section" id="articlesSection"></div>
+        </div>
+      </section>
+
+      <!-- View 4: PHOTOGRAPHY — Darkroom 3-Column Masonry Archive -->
+      <section class="view" id="view-photography" data-view="photography" hidden>
+        <div class="page-wrap">
+          <div class="page-head-row">
+            <div>
+              <span class="mono-eyebrow" id="photoEyebrow"></span>
+              <h1 class="page-title" id="photoHeading">Fotoğraf Seçkisi</h1>
+              <p class="page-lead" id="photoLead"></p>
+            </div>
+            <div class="filter-tabs" id="photoFilters" role="group" aria-label="Fotoğraf kategorileri"></div>
+          </div>
+          <div class="masonry-wall" id="photoMasonry"></div>
+          <p class="page-note" id="photoNote"></p>
+        </div>
+      </section>
+
+      <!-- View 5: SCREENWRITING — Narrative Craft & Atmospheric Frames -->
+      <section class="view" id="view-screenwriting" data-view="screenwriting" hidden>
+        <div class="page-wrap page-narrow">
+          <div class="page-head">
+            <span class="mono-eyebrow" id="screenEyebrow"></span>
+            <h1 class="page-title" id="screenHeading">Senaryo Yazımı</h1>
+            <p class="page-lead" id="screenLead"></p>
+          </div>
+          <div class="screen-prose" id="screenParagraphs"></div>
+          <div class="screen-pillars" id="screenPillars"></div>
+          <div class="screen-frames-block">
+            <h2 class="mono-section-label" id="screenFramesLabel"></h2>
+            <div class="screen-frames-grid" id="screenFramesGrid"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- View 6: INFO — Portrait-Free Atmospheric Feature, Bio & Contact -->
+      <section class="view" id="view-info" data-view="info" hidden>
+        <div class="page-wrap page-narrow">
+          <div class="info-grid">
+            <figure class="info-feature-col">
+              <div class="info-feature-frame">
+                <img
+                  id="infoFeatureImage"
+                  src="assets/images/photo-01.jpg"
+                  alt="Sapanca Teleferik'te yoğun sis içinde yükselen kabin — Fotoğraf: @hsyntnc"
+                />
+              </div>
+              <figcaption class="info-feature-caption" id="infoFeatureCaption"></figcaption>
+            </figure>
+
+            <div class="info-text-col">
+              <span class="mono-eyebrow" id="infoEyebrow"></span>
+              <h1 class="page-title" id="infoHeading">Hüseyin Tunca</h1>
+              <p class="info-lead" id="infoLead"></p>
+              <div id="infoBio"></div>
+
+              <div class="info-block">
+                <h2 class="mono-section-label" id="infoDisciplinesLabel"></h2>
+                <div class="info-tags" id="infoDisciplines"></div>
+              </div>
+
+              <div class="info-block">
+                <h2 class="mono-section-label" id="infoContactLabel"></h2>
+                <div class="info-social-list" id="infoSocials"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Minimal Footer (Inner Views) -->
+    <footer class="site-footer" id="siteFooter">
+      <div class="footer-inner">
+        <span class="footer-copy" id="footerCopy">© 2026 HÜSEYİN TUNCA</span>
+        <div class="footer-links">
+          <a href="#home" data-view-link="home">ANA SAYFA</a>
+          <a href="#books" data-view-link="books">KİTAPLAR</a>
+          <a href="#academic" data-view-link="academic">AKADEMİK</a>
+          <a href="#photography" data-view-link="photography">FOTOĞRAF</a>
+          <a href="#info" data-view-link="info">BİLGİ</a>
+        </div>
+        <div class="footer-socials">
+          <a href="https://instagram.com/hsyntnc" target="_blank" rel="noopener noreferrer">INSTAGRAM</a>
+          <a href="https://x.com/hsyntnca" target="_blank" rel="noopener noreferrer">X</a>
+          <a href="https://independent.academia.edu/HuseyinTunca" target="_blank" rel="noopener noreferrer">ACADEMIA</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Full-Screen Lightbox Dialog -->
+    <div
+      class="lightbox"
+      id="lightbox"
+      role="dialog"
+      aria-modal="true"
+      aria-hidden="true"
+      aria-labelledby="lightboxTitle"
+    >
+      <button type="button" class="lightbox-btn lightbox-close" id="lightboxClose" aria-label="Görseli kapat">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+
+      <button type="button" class="lightbox-btn lightbox-prev" id="lightboxPrev" aria-label="Önceki fotoğraf">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="15 18 9 12 15 6" />
+        </svg>
+      </button>
+
+      <div class="lightbox-dialog">
+        <div class="lightbox-image-wrap">
+          <img class="lightbox-image" id="lightboxImage" src="" alt="" />
+        </div>
+        <div class="lightbox-caption">
+          <div>
+            <span class="lightbox-series" id="lightboxSeries"></span>
+            <h3 class="lightbox-title" id="lightboxTitle"></h3>
+            <p class="lightbox-desc" id="lightboxDesc"></p>
+          </div>
+          <span class="lightbox-counter" id="lightboxCounter">1 / 15</span>
+        </div>
+      </div>
+
+      <button type="button" class="lightbox-btn lightbox-next" id="lightboxNext" aria-label="Sonraki fotoğraf">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="9 18 15 12 9 6" />
+        </svg>
+      </button>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="js/data.js" defer></script>
+    <script src="js/main.js" defer></script>
+  </body>
+</html>
