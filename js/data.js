@@ -1,6 +1,6 @@
 /**
  * Hüseyin Tunca — Merkezi Site İçerik Dosyası (TR / EN)
- * Tam ekran kolaj (9 fotoğraf + 1 kitap), ödüllü fotoğraflar, 15 karelik galeri, kitaplar, tezler, makaleler.
+ * Tam ekran kolaj (8 fotoğraf + 1 kitap), ödüllü fotoğraflar, 14 karelik galeri, kitaplar, tezler, makaleler.
  */
 
 window.SITE_DATA = {
@@ -69,59 +69,49 @@ window.SITE_DATA = {
     ]
   },
 
-  // Ana sayfa kolajı: 10 katman = 9 fotoğraf + YALNIZCA 1 tıklanabilir kitap
+  // Ana sayfa kolajı: 9 katman = 8 fotoğraf + YALNIZCA 1 tıklanabilir kitap
   // Merkezde: B9mRLOmAHWs (ig-center-b9mr.jpg)
   collageItems: [
     // Üst bant
     {
       type: "photo",
-      galleryIndex: 3, // ig-byis (Antakya Ulu Cami)
-      image: "assets/images/ig-byis.jpg",
+      galleryIndex: 3, // ig-csy7 (Serdivan yamaç paraşütü gün batımı)
+      image: "assets/images/ig-csy7.jpg",
       left: "-2%",
       top: "-4%",
-      width: "35%",
+      width: "62%",
       z: 1,
-      tone: "dim"
-    },
-    {
-      type: "photo",
-      galleryIndex: 4, // ig-csy7 (Serdivan yamaç paraşütü gün batımı)
-      image: "assets/images/ig-csy7.jpg",
-      left: "29%",
-      top: "-4%",
-      width: "36%",
-      z: 2,
       tone: "dim"
     },
     {
       type: "photo",
       galleryIndex: 1, // ig-award-sesi-denizin (Sesi Denizin — ödüllü/sergileme)
       image: "assets/images/ig-award-sesi-denizin.jpg",
-      left: "60%",
-      top: "-4%",
+      left: "59%",
+      top: "-11%",
       width: "43%",
-      z: 1,
+      z: 2,
       tone: "dim"
     },
 
     // Yan & orta katmanlar
     {
       type: "photo",
-      galleryIndex: 5, // ig-dtgm (Bir gün güneş çekilir, hayat kalır)
+      galleryIndex: 4, // ig-dtgm (Bir gün güneş çekilir, hayat kalır)
       image: "assets/images/ig-dtgm.jpg",
       left: "-2%",
       top: "27%",
-      width: "30%",
-      z: 2,
+      width: "34%",
+      z: 3,
       tone: "dim"
     },
     {
       type: "photo",
       galleryIndex: 0, // ig-award-gulen-yuzu (Gülen Yüzü — ödüllü/sergileme)
       image: "assets/images/ig-award-gulen-yuzu.jpg",
-      left: "70%",
-      top: "33%",
-      width: "32%",
+      left: "63%",
+      top: "27%",
+      width: "39%",
       z: 3,
       tone: "dim"
     },
@@ -129,43 +119,43 @@ window.SITE_DATA = {
     // Alt bant (kenardan kenara tam doluluk)
     {
       type: "photo",
-      galleryIndex: 6, // ig-cbir (Patara — Yaz Sarıdır)
+      galleryIndex: 5, // ig-cbir (Patara — Yaz Sarıdır)
       image: "assets/images/ig-cbir.jpg",
       left: "-2%",
       top: "59%",
-      width: "29%",
-      z: 3,
+      width: "32%",
+      z: 4,
       tone: "dim"
     },
     {
       type: "photo",
-      galleryIndex: 8, // ig-b9tw (Antakya — Işık)
+      galleryIndex: 7, // ig-b9tw (Antakya — Işık)
       image: "assets/images/ig-b9tw.jpg",
-      left: "24%",
-      top: "64%",
-      width: "44%",
+      left: "26%",
+      top: "61%",
+      width: "46%",
       z: 3,
       tone: "dim"
     },
     {
       type: "photo",
-      galleryIndex: 7, // ig-bb7k (Serdivan — Işıl)
+      galleryIndex: 6, // ig-bb7k (Serdivan — Işıl)
       image: "assets/images/ig-bb7k.jpg",
-      left: "65%",
-      top: "57%",
-      width: "37%",
-      z: 2,
+      left: "68%",
+      top: "59%",
+      width: "34%",
+      z: 4,
       tone: "dim"
     },
 
-    // MERKEZ ODAK: Kullanıcının istediği B9mRLOmAHWs (Siyah Beyaz)
+    // MERKEZ ODAK: B9mRLOmAHWs (Siyah Beyaz)
     {
       type: "photo",
       galleryIndex: 2, // ig-center-b9mr
       image: "assets/images/ig-center-b9mr.jpg",
-      left: "32%",
-      top: "17%",
-      width: "31%",
+      left: "30.5%",
+      top: "16%",
+      width: "32%",
       z: 6,
       tone: "focal"
     },
@@ -178,15 +168,15 @@ window.SITE_DATA = {
       seriesTr: "KİTAP · VADİ YAYINLARI",
       seriesEn: "BOOK · VADİ YAYINLARI",
       image: "assets/images/book-kahramanin-yolculugu.jpg",
-      left: "65.5%",
-      top: "20%",
-      width: "15.5%",
+      left: "61%",
+      top: "31%",
+      width: "14.5%",
       z: 8,
       tone: "book"
     }
   ],
 
-  screenwritingShowcaseIndexes: [2, 5, 10], // B9mRLOmAHWs, DTGMSxjCGKj, İznik Gölü
+  screenwritingShowcaseIndexes: [2, 4, 9], // B9mRLOmAHWs, DTGMSxjCGKj, İznik Gölü
 
   translations: {
     tr: {
@@ -225,7 +215,7 @@ window.SITE_DATA = {
       photography: {
         eyebrow: "INSTAGRAM @HSYNTNC",
         heading: "Fotoğraf Seçkisi",
-        lead: "Sergileme ödülü alan çalışmalarım ve @hsyntnc arşivimden seçilmiş 15 kare. Tam ekran görüntülemek için fotoğraflara tıklayabilirsiniz.",
+        lead: "Sergileme ödülü alan çalışmalarım ve @hsyntnc arşivimden seçilmiş 14 kare. Tam ekran görüntülemek için fotoğraflara tıklayabilirsiniz.",
         awardBadge: "ÖDÜLLÜ / SERGİLEME",
         filters: [
           { id: "all", label: "TÜMÜ" },
@@ -267,15 +257,6 @@ window.SITE_DATA = {
             caption: "Geometrik pencere örgüsü ve zemin gölgeleri arasında tekil silüet.",
             image: "assets/images/ig-center-b9mr.jpg",
             alt: "Geometrik kafes pencere önünde yürüyen silüet ve siyah-beyaz ışık gölge oyunu"
-          },
-          {
-            id: "ig-byis",
-            category: "atmosphere",
-            series: "Ulu Cami, Antakya · 2019",
-            title: "Pencere Önü",
-            caption: "Taş kemerler ve gün ışığıyla aydınlanan dingin iç mekân. (Fotoğraf: @mernuray)",
-            image: "assets/images/ig-byis.jpg",
-            alt: "Antakya Ulu Cami'de açık pencere önünde duran kişi ve taş kemerler"
           },
           {
             id: "ig-csy7",
@@ -584,7 +565,7 @@ window.SITE_DATA = {
       photography: {
         eyebrow: "INSTAGRAM @HSYNTNC",
         heading: "Photography Archive",
-        lead: "15 curated frames including exhibition-selected works from @hsyntnc. Click any photograph to view full screen.",
+        lead: "14 curated frames including exhibition-selected works from @hsyntnc. Click any photograph to view full screen.",
         awardBadge: "EXHIBITED / AWARD",
         filters: [
           { id: "all", label: "ALL" },
@@ -626,15 +607,6 @@ window.SITE_DATA = {
             caption: "A lone silhouette crossing geometric lattice light and shadow.",
             image: "assets/images/ig-center-b9mr.jpg",
             alt: "Monochrome silhouette walking past a geometric lattice window casting floor shadows"
-          },
-          {
-            id: "ig-byis",
-            category: "atmosphere",
-            series: "Ulu Cami, Antakya · 2019",
-            title: "By the Window",
-            caption: "Stone arches and quiet daylight inside Antakya Grand Mosque. (Photo: @mernuray)",
-            image: "assets/images/ig-byis.jpg",
-            alt: "Person standing beside an open window beneath stone arches in Antakya Grand Mosque"
           },
           {
             id: "ig-csy7",
