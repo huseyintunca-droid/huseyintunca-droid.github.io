@@ -1,6 +1,6 @@
 /**
  * Hüseyin Tunca — Merkezi Site İçerik Dosyası (TR / EN)
- * Tam ekran kolaj (8 fotoğraf), ödüllü fotoğraflar, 14 karelik galeri, kitaplar, tezler, makaleler.
+ * Tam ekran boşluksuz/örtüşmesiz mozaik (21 fotoğraf), ödüllü fotoğraflar, 24 karelik galeri, kitaplar, tezler, makaleler.
  */
 
 window.SITE_DATA = {
@@ -69,96 +69,29 @@ window.SITE_DATA = {
     ]
   },
 
-  // Ana sayfa kolajı: 8 fotoğraf (kitapsız, portresiz, tam ekran katmanlı)
-  // Merkezde: B9mRLOmAHWs (ig-center-b9mr.jpg)
+  // Ana sayfa mozaiği: 21 özgün fotoğraf (6x4 örtüşmesiz ızgara, merkezde 2x2 B9mRLOmAHWs)
   collageItems: [
-    // Üst bant
-    {
-      type: "photo",
-      galleryIndex: 3, // ig-csy7 (Serdivan yamaç paraşütü gün batımı)
-      image: "assets/images/ig-csy7.jpg",
-      left: "-2%",
-      top: "-4%",
-      width: "65%",
-      z: 1,
-      tone: "dim"
-    },
-    {
-      type: "photo",
-      galleryIndex: 1, // ig-award-sesi-denizin (Sesi Denizin — ödüllü/sergileme)
-      image: "assets/images/ig-award-sesi-denizin.jpg",
-      left: "61%",
-      top: "-9%",
-      width: "41%",
-      z: 2,
-      tone: "dim"
-    },
-
-    // Yan & orta katmanlar
-    {
-      type: "photo",
-      galleryIndex: 4, // ig-dtgm (Bir gün güneş çekilir, hayat kalır)
-      image: "assets/images/ig-dtgm.jpg",
-      left: "-2%",
-      top: "27%",
-      width: "38%",
-      z: 3,
-      tone: "dim"
-    },
-    {
-      type: "photo",
-      galleryIndex: 0, // ig-award-gulen-yuzu (Gülen Yüzü — ödüllü/sergileme)
-      image: "assets/images/ig-award-gulen-yuzu.jpg",
-      left: "63%",
-      top: "29%",
-      width: "39%",
-      z: 3,
-      tone: "dim"
-    },
-
-    // Alt bant (kenardan kenara tam doluluk)
-    {
-      type: "photo",
-      galleryIndex: 5, // ig-cbir (Patara — Yaz Sarıdır)
-      image: "assets/images/ig-cbir.jpg",
-      left: "-2%",
-      top: "59%",
-      width: "32%",
-      z: 4,
-      tone: "dim"
-    },
-    {
-      type: "photo",
-      galleryIndex: 7, // ig-b9tw (Antakya — Işık)
-      image: "assets/images/ig-b9tw.jpg",
-      left: "26%",
-      top: "60%",
-      width: "48%",
-      z: 3,
-      tone: "dim"
-    },
-    {
-      type: "photo",
-      galleryIndex: 6, // ig-bb7k (Serdivan — Işıl)
-      image: "assets/images/ig-bb7k.jpg",
-      left: "68%",
-      top: "59%",
-      width: "34%",
-      z: 4,
-      tone: "dim"
-    },
-
-    // MERKEZ ODAK: B9mRLOmAHWs (Siyah Beyaz — tam ortalı)
-    {
-      type: "photo",
-      galleryIndex: 2, // ig-center-b9mr
-      image: "assets/images/ig-center-b9mr.jpg",
-      left: "34%",
-      top: "16%",
-      width: "32%",
-      z: 6,
-      tone: "focal"
-    }
+    { galleryIndex: 15, tone: "dim", pos: "center 30%" }, // Gecenin Rengi, Karın Sesi
+    { galleryIndex: 3,  tone: "dim", pos: "center center" }, // Gün Batımında Süzülüş
+    { galleryIndex: 16, tone: "dim", pos: "center 42%" }, // Sis ve… (Poyrazlar)
+    { galleryIndex: 19, tone: "dim", pos: "center 72%" }, // Sakin… (tuğla duvar)
+    { galleryIndex: 2,  tone: "focal", pos: "center 56%" }, // MERKEZ 2x2: Siyah Beyaz (B9mRLOmAHWs)
+    { galleryIndex: 21, tone: "dim", pos: "center 52%" }, // Dingin Su
+    { galleryIndex: 10, tone: "dim", pos: "center 46%" }, // Kedi ve Zaman
+    { galleryIndex: 8,  tone: "dim", pos: "center center" }, // Sisli… (Sapanca)
+    { galleryIndex: 1,  tone: "dim", pos: "22% 66%" }, // Sesi Denizin (ödüllü)
+    { galleryIndex: 0,  tone: "dim", pos: "65% 42%" }, // Gülen Yüzü (ödüllü)
+    { galleryIndex: 17, tone: "dim", pos: "center 50%" }, // Sonbahar Sanattır (Doğançay)
+    { galleryIndex: 4,  tone: "dim", pos: "center 58%" }, // Bir Gün Güneş Çekilir, Hayat Kalır
+    { galleryIndex: 18, tone: "dim", pos: "center 45%" }, // Gece ve Kelebekler
+    { galleryIndex: 20, tone: "dim", pos: "center 65%" }, // Yavaş
+    { galleryIndex: 6,  tone: "dim", pos: "center center" }, // Işıl
+    { galleryIndex: 23, tone: "dim", pos: "center 28%" }, // Kanyon ve Taş Kemer
+    { galleryIndex: 9,  tone: "dim", pos: "center 58%" }, // Göl Kıyısında (İznik)
+    { galleryIndex: 7,  tone: "dim", pos: "35% center" }, // Işık (Antakya Ulu Cami)
+    { galleryIndex: 5,  tone: "dim", pos: "center 55%" }, // Yaz Sarıdır… (Patara)
+    { galleryIndex: 22, tone: "dim", pos: "center 55%" }, // Sonbahar Gibi
+    { galleryIndex: 12, tone: "dim", pos: "center center" }  // Yağmur Damlaları ve Silüet
   ],
 
   screenwritingShowcaseIndexes: [2, 4, 9], // B9mRLOmAHWs, DTGMSxjCGKj, İznik Gölü
@@ -200,7 +133,7 @@ window.SITE_DATA = {
       photography: {
         eyebrow: "INSTAGRAM @HSYNTNC",
         heading: "Fotoğraf Seçkisi",
-        lead: "Sergileme ödülü alan çalışmalarım ve @hsyntnc arşivimden seçilmiş 14 kare. Tam ekran görüntülemek için fotoğraflara tıklayabilirsiniz.",
+        lead: "Sergileme ödülü alan çalışmalarım ve @hsyntnc arşivimden seçilmiş 24 kare. Tam ekran görüntülemek için fotoğraflara tıklayabilirsiniz.",
         awardBadge: "ÖDÜLLÜ / SERGİLEME",
         filters: [
           { id: "all", label: "TÜMÜ" },
@@ -341,6 +274,96 @@ window.SITE_DATA = {
             caption: "Ön planda çiçeklerle çerçevelenmiş güneşli Bratislava sokak yürüyüşü.",
             image: "assets/images/photo-12.jpg",
             alt: "Bratislava eski şehir sokağında yürüyen insanlar, ön planda koyu çiçekler"
+          },
+          {
+            id: "ig-extra-1",
+            category: "street",
+            series: "Bratislava · 2024",
+            title: "Zamanın Tekerleği",
+            caption: "Bratislava Eski Şehir taş sokağında klasik yüksek tekerlekli bisiklet ve saat kulesi.",
+            image: "assets/images/ig-extra-01.jpg",
+            alt: "Bratislava Eski Şehir taş sokağında yüksek tekerlekli klasik bisiklet ve saat kulesi"
+          },
+          {
+            id: "ig-extra-2",
+            category: "atmosphere",
+            series: "18 Ocak 2026",
+            title: "Gecenin Rengi, Karın Sesi",
+            caption: "Sokak lambası ışığında kehribar yapraklar ve geceye düşen kar taneleri.",
+            image: "assets/images/ig-extra-02.jpg",
+            alt: "Gece sokak lambası ışığında turuncu sonbahar yaprakları ve yağan kar taneleri"
+          },
+          {
+            id: "ig-extra-3",
+            category: "atmosphere",
+            series: "Poyrazlar Gölü, Sakarya · 2025",
+            title: "Sis ve…",
+            caption: "Poyrazlar Gölü üzerinde yoğun sis perdesinden süzülen solgun sabah güneşi.",
+            image: "assets/images/ig-extra-03.jpg",
+            alt: "Poyrazlar Gölü üzerinde yoğun sis, ağaç silüeti ve solgun sabah güneşi yansıması"
+          },
+          {
+            id: "ig-extra-4",
+            category: "atmosphere",
+            series: "Doğançay, Sakarya · 2025",
+            title: "Sonbahar Sanattır",
+            caption: "“Sonbahar sanattır, diğerleri mevsim…” Doğançay kayalıklarında şelale ve güz renkleri.",
+            image: "assets/images/ig-extra-04.jpg",
+            alt: "Doğançay kanyonunda sonbahar yaprakları arasından akan şelale ve kayalık gölet"
+          },
+          {
+            id: "ig-extra-5",
+            category: "atmosphere",
+            series: "Sakarya Köprüsü · 2025",
+            title: "Gece ve Kelebekler",
+            caption: "Gece ışığında ağaç yaprakları etrafında uçuşan kelebek sürüsü.",
+            image: "assets/images/ig-extra-05.jpg",
+            alt: "Gece karanlığında ışıkla aydınlanan ağaç yaprakları etrafında uçuşan kelebekler"
+          },
+          {
+            id: "ig-extra-6",
+            category: "street",
+            series: "27 Kasım 2024",
+            title: "Sakin…",
+            caption: "Kızıl tuğla duvarı bölen diyagonal gölge altında tek başına bir mola.",
+            image: "assets/images/ig-extra-06.jpg",
+            alt: "Kızıl tuğla duvar ve çapraz gölge önünde ahşap bankta oturan yalnız kişi"
+          },
+          {
+            id: "ig-extra-7",
+            category: "street",
+            series: "17 Ekim 2024",
+            title: "Yavaş",
+            caption: "Yağmur sonrası taş zeminde su halkaları ve siyah-beyaz perspektif.",
+            image: "assets/images/ig-extra-07.jpg",
+            alt: "Siyah-beyaz yağmurlu taş kaldırım ve su birikintisinde halka dalgaları"
+          },
+          {
+            id: "ig-extra-8",
+            category: "atmosphere",
+            series: "15 Ekim 2023",
+            title: "Dingin Su",
+            caption: "Sisli sabah suyunu sessizce yaran kürek ve ince dalga izi.",
+            image: "assets/images/ig-extra-08.jpg",
+            alt: "Sisli durgun göl suyunu yaran kürek ve oluşturduğu sakin dalga izleri"
+          },
+          {
+            id: "ig-extra-9",
+            category: "atmosphere",
+            series: "2 Ekim 2023",
+            title: "Sonbahar Gibi",
+            caption: "Durgun su birikintisinde tersyüz olan sonbahar ağaçları ve dökülen yapraklar.",
+            image: "assets/images/ig-extra-09.jpg",
+            alt: "Sonbahar ağaçlarının ve yapraklarının durgun su birikintisindeki ayna yansıması"
+          },
+          {
+            id: "ig-extra-10",
+            category: "atmosphere",
+            series: "11 Ağustos 2023",
+            title: "Kanyon ve Taş Kemer",
+            caption: "Sarp kayalıklar arasında yükselen tarihi taş kemer köprü ve berrak dere yansıması.",
+            image: "assets/images/ig-extra-10.jpg",
+            alt: "Kayalık kanyon üzerinde tarihi taş kemer köprü ve berrak dere yansıması"
           }
         ]
       },
@@ -550,7 +573,7 @@ window.SITE_DATA = {
       photography: {
         eyebrow: "INSTAGRAM @HSYNTNC",
         heading: "Photography Archive",
-        lead: "14 curated frames including exhibition-selected works from @hsyntnc. Click any photograph to view full screen.",
+        lead: "24 curated frames including exhibition-selected works from @hsyntnc. Click any photograph to view full screen.",
         awardBadge: "EXHIBITED / AWARD",
         filters: [
           { id: "all", label: "ALL" },
@@ -691,6 +714,96 @@ window.SITE_DATA = {
             caption: "Sunlit cobblestone walk framed by deep blossoms in the foreground.",
             image: "assets/images/photo-12.jpg",
             alt: "Pedestrians walking down a sunny Bratislava Old Town street with dark flowers in foreground"
+          },
+          {
+            id: "ig-extra-1",
+            category: "street",
+            series: "Bratislava · 2024",
+            title: "Wheel of Time",
+            caption: "A vintage penny-farthing bicycle along a cobblestone lane toward Bratislava's Old Town clocktower.",
+            image: "assets/images/ig-extra-01.jpg",
+            alt: "Vintage high-wheel penny-farthing bicycle on a cobblestone street with Bratislava clocktower"
+          },
+          {
+            id: "ig-extra-2",
+            category: "atmosphere",
+            series: "January 18, 2026",
+            title: "Color of Night, Sound of Snow",
+            caption: "Amber leaves glowing beneath a streetlamp amidst falling winter snowflakes.",
+            image: "assets/images/ig-extra-02.jpg",
+            alt: "Amber autumn leaves illuminated by a streetlamp at night with falling snow"
+          },
+          {
+            id: "ig-extra-3",
+            category: "atmosphere",
+            series: "Lake Poyrazlar, Sakarya · 2025",
+            title: "Mist and…",
+            caption: "A pale morning sun diffusing through dense fog and still reflections over Lake Poyrazlar.",
+            image: "assets/images/ig-extra-03.jpg",
+            alt: "Foggy morning sun and bare trees reflected across Lake Poyrazlar"
+          },
+          {
+            id: "ig-extra-4",
+            category: "atmosphere",
+            series: "Doğançay, Sakarya · 2025",
+            title: "Autumn Is Art",
+            caption: "“Autumn is art, the others are seasons…” A slender waterfall framed by autumn foliage in Doğançay.",
+            image: "assets/images/ig-extra-04.jpg",
+            alt: "Slender waterfall flowing down rocky gorge surrounded by autumn leaves at Doğançay"
+          },
+          {
+            id: "ig-extra-5",
+            category: "atmosphere",
+            series: "Sakarya Bridge · 2025",
+            title: "Night & Butterflies",
+            caption: "A luminous swarm of butterflies fluttering beside illuminated leaves in the night air.",
+            image: "assets/images/ig-extra-05.jpg",
+            alt: "Illuminated butterflies fluttering beside green foliage against a dark night sky"
+          },
+          {
+            id: "ig-extra-6",
+            category: "street",
+            series: "November 27, 2024",
+            title: "Quiet…",
+            caption: "A solitary pause on a wooden bench beneath a diagonal shadow across warm brickwork.",
+            image: "assets/images/ig-extra-06.jpg",
+            alt: "Solitary person seated on a wooden bench before a red-brick wall split by diagonal shadow"
+          },
+          {
+            id: "ig-extra-7",
+            category: "street",
+            series: "October 17, 2024",
+            title: "Slow",
+            caption: "Raindrop ripples and low-angle monochrome perspective across wet stone pavement.",
+            image: "assets/images/ig-extra-07.jpg",
+            alt: "Black-and-white low-angle view of wet stone pavement and raindrop ripples"
+          },
+          {
+            id: "ig-extra-8",
+            category: "atmosphere",
+            series: "October 15, 2023",
+            title: "Still Water",
+            caption: "An oar gently parting mirror-calm misty water with fine wake lines.",
+            image: "assets/images/ig-extra-08.jpg",
+            alt: "Oar blade parting misty mirror-still lake water with fine wake ripples"
+          },
+          {
+            id: "ig-extra-9",
+            category: "atmosphere",
+            series: "October 2, 2023",
+            title: "Like Autumn",
+            caption: "Golden and green autumn branches mirrored across a quiet rain pool.",
+            image: "assets/images/ig-extra-09.jpg",
+            alt: "Autumn trees and fallen leaves mirrored in a calm shallow pool"
+          },
+          {
+            id: "ig-extra-10",
+            category: "atmosphere",
+            series: "August 11, 2023",
+            title: "Canyon & Stone Arch",
+            caption: "A historic stone arch bridge spanning high above a rocky gorge and its river reflection.",
+            image: "assets/images/ig-extra-10.jpg",
+            alt: "Historic stone arch bridge spanning a wooded canyon reflected in a clear river"
           }
         ]
       },

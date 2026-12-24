@@ -199,38 +199,18 @@
     if (canvas && Array.isArray(DATA.collageItems)) {
       canvas.innerHTML = DATA.collageItems
         .map((item) => {
-          const style = `left:${item.left};top:${item.top};width:${item.width};z-index:${item.z};`;
-          const toneClass = item.tone ? `tone-${item.tone}` : "";
-
-          if (item.type === "book") {
-            const series = state.lang === "en" ? item.seriesEn : item.seriesTr;
-            return `
-              <button
-                type="button"
-                class="collage-tile ${toneClass}"
-                style="${style}"
-                data-view-link="books"
-                aria-label="${escapeHtml(copy.a11y.openBook)}: ${escapeHtml(item.title)}"
-              >
-                <img src="${escapeHtml(item.image)}" alt="${escapeHtml(item.title)}" loading="eager" />
-                <span class="collage-tile-label">
-                  <span class="collage-label-kicker">${escapeHtml(series)}</span>
-                  <span class="collage-label-title">${escapeHtml(item.title)}</span>
-                </span>
-              </button>`;
-          }
-
           const photo = galleryItems[item.galleryIndex];
           if (!photo) return "";
+          const toneClass = item.tone ? `tone-${item.tone}` : "";
+          const imgPos = item.pos || "center center";
           return `
             <button
               type="button"
               class="collage-tile ${toneClass}"
-              style="${style}"
               data-gallery-index="${item.galleryIndex}"
               aria-label="${escapeHtml(copy.a11y.openPhoto)}: ${escapeHtml(photo.title)}"
             >
-              <img src="${escapeHtml(photo.image)}" alt="${escapeHtml(photo.alt)}" loading="eager" />
+              <img src="${escapeHtml(photo.image)}" alt="${escapeHtml(photo.alt)}" style="object-position:${escapeHtml(imgPos)};" loading="eager" />
               <span class="collage-tile-label">
                 <span class="collage-label-kicker">${escapeHtml(photo.series)}</span>
                 <span class="collage-label-title">${escapeHtml(photo.title)}</span>
@@ -438,8 +418,9 @@
       .map((item, idx) => ({ item, idx }))
       .filter(({ item }) => state.photoFilter === "all" || item.category === state.photoFilter);
 
-    const cols = [[], [], []];
-    indexed.forEach((entry, i) => cols[i % 3].push(entry));
+    const colCount = window.innerWidth <= 640 ? 2 : window.innerWidth <= 1080 ? 3 : 4;
+    const cols = Array.from({ length: colCount }, () => []);
+    indexed.forEach((entry, i) => cols[i % colCount].push(entry));
     masonryEl.innerHTML = cols
       .map((col) => `<div class="masonry-col">${col.map(({ item, idx }) => buildPhotoCard(item, idx)).join("")}</div>`)
       .join("");
@@ -708,6 +689,16 @@
 
     window.addEventListener("popstate", () => setView(getViewFromHash(), false));
     window.addEventListener("hashchange", () => setView(getViewFromHash(), false));
+
+    if (typeof window.matchMedia === "function") {
+      [window.matchMedia("(max-width: 1080px)"), window.matchMedia("(max-width: 640px)")].forEach((mq) => {
+        if (typeof mq.addEventListener === "function") {
+          mq.addEventListener("change", () => renderPhotographyView());
+        } else if (typeof mq.addListener === "function") {
+          mq.addListener(() => renderPhotographyView());
+        }
+      });
+    }
 
     document.addEventListener("keydown", (e) => {
       if (state.lightboxIndex >= 0) {

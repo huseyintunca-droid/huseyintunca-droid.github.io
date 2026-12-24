@@ -4,8 +4,8 @@ Saf HTML, CSS ve JavaScript ile hazırlanmış, kurulum gerektirmeyen, tam ekran
 
 ## Bölümler
 
-- **`ANA SAYFA`:** Portresiz ve kitapsız tam ekran katmanlı kolaj (**8 fotoğraf**). Merkezde **`B9mRLOmAHWs`** (*Siyah Beyaz*) yer alır.
-- **`FOTOĞRAF`:** Sergileme ödüllü ***Gülen Yüzü*** ve ***Sesi Denizin*** (her biri altında *"Avrupa Birliği Günü, Türkiye'nin Yüzleri yarışması / sergileme"* notuyla) dahil **14 özgün fotoğraf**, her birinin altında görünür başlık ve açıklama + kategori filtresi (*TÜMÜ / ÖDÜLLÜ / SERGİLEME / DOĞA & ATMOSFER / SOKAK & AN*).
+- **`ANA SAYFA`:** Portresiz ve kitapsız, **örtüşmesiz `6×4` karanlık fotoğraf mozaiği (21 fotoğraf)**; merkezde `2×2` olarak **`B9mRLOmAHWs`** (*Siyah Beyaz*) yer alır. Fareyle üzerine gelindiğinde hiçbir fotoğraf diğerini kapatmadan kendi çerçevesinde büyür.
+- **`FOTOĞRAF`:** Sergileme ödüllü ***Gülen Yüzü*** ve ***Sesi Denizin*** (her biri altında *"Avrupa Birliği Günü, Türkiye'nin Yüzleri yarışması / sergileme"* notuyla) dahil **24 özgün fotoğraf**, masaüstünde 4 sütunlu galeri (tablet 3, mobil 2 sütun), her birinin altında görünür başlık ve açıklama + kategori filtresi (*TÜMÜ / ÖDÜLLÜ / SERGİLEME / DOĞA & ATMOSFER / SOKAK & AN*).
 - **`KİTAPLAR`:** Gerçek kapak fotoğraflarıyla *Türk Masallarında Kahramanın Yolculuğu*, *Dede Korkut Hikâyeleri* ve *Sakarya Türbeleri*.
 - **`AKADEMİK`:** `YÖKTEZ` PDF bağlantılı Doktora (`862758`) ve Yüksek Lisans (`553830`) tezleri ile `Academia.edu` profili ve 3 makale.
 - **`SENARYO`:** Dramatik yapı, karakter ve görsel anlatım yaklaşımı + 3 atmosferik kare.
