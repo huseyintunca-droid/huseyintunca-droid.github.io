@@ -410,8 +410,8 @@ window.SITE_DATA = {
             title: "Sakarya Türbeleri",
             authors: "Prof. Dr. İsmail Güleç & Hüseyin Tunca",
             cover: "assets/images/book-sakarya-turbeleri.jpg",
-            coverAlt: "Sakarya Türbeleri kitap kapağı ve lansman görseli",
-            coverRatio: "banner",
+            coverAlt: "Sakarya Türbeleri kitap kapağı — İsmail Güleç & Hüseyin Tunca, Sakarya Büyükşehir Belediyesi",
+            coverRatio: "portrait",
             specs: ["Sakarya Büyükşehir Belediyesi Kültür Yayınları", "2021"],
             description:
               "Prof. Dr. İsmail Güleç ile birlikte kaleme alınan; Sakarya'nın tüm ilçelerindeki 85 türbeyi ve bu mekânlara bağlı kültürel anlatıları belgeleyen kapsamlı saha araştırması.",
@@ -850,8 +850,8 @@ window.SITE_DATA = {
             title: "Sakarya Türbeleri",
             authors: "Prof. Dr. İsmail Güleç & Hüseyin Tunca",
             cover: "assets/images/book-sakarya-turbeleri.jpg",
-            coverAlt: "Sakarya Türbeleri book cover and launch banner",
-            coverRatio: "banner",
+            coverAlt: "Sakarya Türbeleri book cover — İsmail Güleç & Hüseyin Tunca, Sakarya Metropolitan Municipality",
+            coverRatio: "portrait",
             specs: ["Sakarya Büyükşehir Belediyesi Kültür Yayınları", "2021"],
             description:
               "Co-authored with Prof. Dr. İsmail Güleç; a comprehensive field and cultural study documenting 85 historic shrines across Sakarya's districts and their stories.",
