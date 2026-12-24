@@ -1,6 +1,6 @@
 /**
  * Hüseyin Tunca — Merkezi Site İçerik Dosyası (TR / EN)
- * Tam ekran boşluksuz/örtüşmesiz mozaik (21 fotoğraf), ödüllü fotoğraflar, 24 karelik galeri, kitaplar, tezler, makaleler.
+ * Tam ekran boşluksuz/örtüşmesiz mozaik (20 fotoğraf), ödüllü fotoğraflar, 24 karelik galeri, kitaplar, tezler, makaleler.
  */
 
 window.SITE_DATA = {
@@ -69,7 +69,7 @@ window.SITE_DATA = {
     ]
   },
 
-  // Ana sayfa mozaiği: 21 özgün fotoğraf (6x4 örtüşmesiz ızgara, merkezde 2x2 B9mRLOmAHWs)
+  // Ana sayfa mozaiği: TAM 20 özgün fotoğraf (6x4 örtüşmesiz ızgara: merkezde 2x2 Siyah Beyaz + altta 2x1 Göl Kıyısında + 18 küçük kare)
   collageItems: [
     { galleryIndex: 15, tone: "dim", pos: "center 30%" }, // Gecenin Rengi, Karın Sesi
     { galleryIndex: 3,  tone: "dim", pos: "center center" }, // Gün Batımında Süzülüş
@@ -83,14 +83,13 @@ window.SITE_DATA = {
     { galleryIndex: 0,  tone: "dim", pos: "65% 42%" }, // Gülen Yüzü (ödüllü)
     { galleryIndex: 17, tone: "dim", pos: "center 50%" }, // Sonbahar Sanattır (Doğançay)
     { galleryIndex: 4,  tone: "dim", pos: "center 58%" }, // Bir Gün Güneş Çekilir, Hayat Kalır
-    { galleryIndex: 18, tone: "dim", pos: "center 45%" }, // Gece ve Kelebekler
+    { galleryIndex: 14, tone: "dim", pos: "center 50%" }, // Yeşil Patika
     { galleryIndex: 20, tone: "dim", pos: "center 65%" }, // Yavaş
     { galleryIndex: 6,  tone: "dim", pos: "center center" }, // Işıl
     { galleryIndex: 23, tone: "dim", pos: "center 28%" }, // Kanyon ve Taş Kemer
-    { galleryIndex: 9,  tone: "dim", pos: "center 58%" }, // Göl Kıyısında (İznik)
     { galleryIndex: 7,  tone: "dim", pos: "35% center" }, // Işık (Antakya Ulu Cami)
+    { galleryIndex: 9,  tone: "wide", pos: "center 58%" }, // ALT MERKEZ 2x1: Göl Kıyısında (İznik)
     { galleryIndex: 5,  tone: "dim", pos: "center 55%" }, // Yaz Sarıdır… (Patara)
-    { galleryIndex: 22, tone: "dim", pos: "center 55%" }, // Sonbahar Gibi
     { galleryIndex: 12, tone: "dim", pos: "center center" }  // Yağmur Damlaları ve Silüet
   ],
 
@@ -277,12 +276,12 @@ window.SITE_DATA = {
           },
           {
             id: "ig-extra-1",
-            category: "street",
-            series: "Bratislava · 2024",
-            title: "Zamanın Tekerleği",
-            caption: "Bratislava Eski Şehir taş sokağında klasik yüksek tekerlekli bisiklet ve saat kulesi.",
+            category: "atmosphere",
+            series: "1 Haziran 2023",
+            title: "Yeşil Patika",
+            caption: "Kızıl sürgünlü çalılar ve sık ağaçlar arasından taş basamaklara uzanan bahçe yolu.",
             image: "assets/images/ig-extra-01.jpg",
-            alt: "Bratislava Eski Şehir taş sokağında yüksek tekerlekli klasik bisiklet ve saat kulesi"
+            alt: "Ağaçlar ve kızıl yapraklı bitkiler arasında taş döşeli yeşil bahçe patikası"
           },
           {
             id: "ig-extra-2",
@@ -717,12 +716,12 @@ window.SITE_DATA = {
           },
           {
             id: "ig-extra-1",
-            category: "street",
-            series: "Bratislava · 2024",
-            title: "Wheel of Time",
-            caption: "A vintage penny-farthing bicycle along a cobblestone lane toward Bratislava's Old Town clocktower.",
+            category: "atmosphere",
+            series: "June 1, 2023",
+            title: "Green Pathway",
+            caption: "A quiet stone garden path winding between evergreens and red-tipped shrubs.",
             image: "assets/images/ig-extra-01.jpg",
-            alt: "Vintage high-wheel penny-farthing bicycle on a cobblestone street with Bratislava clocktower"
+            alt: "Lush green garden pathway lined with red-tipped shrubs leading to stone steps"
           },
           {
             id: "ig-extra-2",
